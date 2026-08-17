@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_my_first_cas",
+  "source_file": "My_Snippets/My First Cas.sas",
+  "source_blob_sha": "a8d06d31b5770e936b9b55faf3302096a352b53e",
+  "source_commit": "68b662de7208c0d06321b25fb6c8ea41ce736bab",
+  "notes": "Byte-identical to the repo's script: starts a named CAS session, assigns librefs for all caslibs, and loads sashelp.cars into caslib casuser via PROC CASUTIL LOAD. Runs unmodified; only an autoexec obs=100 cap was added."
+}

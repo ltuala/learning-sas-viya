@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T18:30:00Z",
+  "_captured_run_id": "r_980d01fdfd534b3cafcd2ea21c6d90e8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: 'CASLIB' is now casuser for session MYSESSION.",
+    "NOTE: 'CASUSER(jenner)' is now the active caslib.",
+    "NOTE: Cloud Analytic Services made the uploaded file available as table CASCARS in caslib CASUSER(jenner).",
+    "NOTE: The table CASCARS has been created in caslib CASUSER(jenner) from binary data uploaded to Cloud Analytic Services."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

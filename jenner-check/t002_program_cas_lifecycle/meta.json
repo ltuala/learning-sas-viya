@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_program_cas_lifecycle",
+  "source_file": "Programs/Program.sas",
+  "source_blob_sha": "ba4064e199530c0ea54561e5ece5eedf919214c1",
+  "source_commit": "68b662de7208c0d06321b25fb6c8ea41ce736bab",
+  "notes": "Byte-identical to the repo's script: same CAS session + PROC CASUTIL LOAD as My_Snippets/My First Cas.sas, plus an explicit CAS session terminate at the end -- exercises the full session lifecycle. Runs unmodified; only an autoexec obs=100 cap was added."
+}
